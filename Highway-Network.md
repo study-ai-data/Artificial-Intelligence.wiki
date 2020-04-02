@@ -19,7 +19,7 @@
 
 * T: Transform Gate
 * C: Carry Gate (C = 1-T)
-* 그래서 위에 적은 것처럼 y = Wx + c라는 기본값으로 식을 정리하면 다음과 같은 결과가 나온다:<br>
+* 그래서 위에 적은 것처럼 y = Wx + b라는 기본값으로 식을 정리하면 다음과 같은 결과가 나온다:<br>
 ![image](https://user-images.githubusercontent.com/38516906/78225684-939c4600-7505-11ea-8c9a-7c8be3e6e7ea.png)
   * **T가 0일 때, input이 output으로 바로 전송된다.(x와 y값이 같다는 의미)**(Highway Network라고 불리는 이유)
   * T가 1일 때, non-linear activated transformed input을 output으로 사용할 수 있다.
