@@ -1,29 +1,23 @@
 1. ```permute(*dims)```: 축을 변경(row와 col의 값을 서로 변경)
-   * *dims(python: int...): 
+   - [x] *dims(python: int...): 
    ```python 
    ### Example 1
-   # input
-   import torch
-
-   a = torch.tensor([[1,3,5],[2,4,6]])
-   print(a)
-   print(a.size())
-
-   b = a.permute(1,0)
-   print(b)
-   print(b.size())
-   ```
-   ```python
-   # output
+   >>> a = torch.tensor([[1,3,5],[2,4,6]])
+   >>> a
    tensor([[1, 2],
            [3, 4],
            [5, 6]])
+   >>> a.size()
    torch.Size([3, 2])
-   #------------------------------------------#
+   
+   >>> b = a.permute(1,0)
+   >>> b 
    tensor([[1, 3, 5],
-           [2, 4, 6]])
+           [2, 4, 6]])   
+   >>> b.size()
    torch.Size([2, 3])
    ```
+
    ```python
    ### Example 2
    >>> x = torch.randn(2, 3, 5)
