@@ -55,3 +55,8 @@
            [6]])
    torch.Size([6, 1])
    ```
+
+
+
+
+https://pytorch.org/docs/stable/tensors.html 참고
