@@ -1,1 +1,1 @@
-### [유용한 사이트](https://github.com/study-artificial-intelligence/Artificial-Intelligence/wiki/useful-ko)
+### [유용한 사이트](https://github.com/study-artificial-intelligence/Artificial-Intelligence/wiki/useful-ko-site)
